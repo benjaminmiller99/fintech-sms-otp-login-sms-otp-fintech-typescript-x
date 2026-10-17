@@ -42,3 +42,7 @@ Your key comes from the [Infrai console](https://infrai.cc) (Google/GitHub); one
 **Fintech SMS OTP Login SMS OTP Fintech Typescript X: SMS (required for real sending)**
 
 Many carriers and regions require a **pre-approved template and signature** before delivery. Register once with `POST /v1/sms/template/create` and `POST /v1/sms/signature/create`, then reference the template id when sending. Sandbox or test numbers may work without it, but production traffic will not.
+
+## Further reading
+
+- [Blocked Number Gate: Node.js SMS OTP 2FA Suppression for Approval Requests](docs/blocked-number-gate-node-js-sms-otp-2fa-suppressi-mggc6s.md)
