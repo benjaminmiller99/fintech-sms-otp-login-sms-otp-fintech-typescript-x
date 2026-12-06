@@ -44,3 +44,7 @@ The snippet above stays copy-paste simple. Before you ship, a few **required** s
 **Fintech SMS OTP Login SMS OTP Fintech Typescript X: SMS (required for real sending)**
 - **Fintech SMS OTP Login SMS OTP Fintech Typescript X:** Many carriers/regions require a **pre-approved template and signature** before delivery. Register once with `POST /v1/sms/template/create` and `POST /v1/sms/signature/create`, then reference the template id when sending.
 - **Fintech SMS OTP Login SMS OTP Fintech Typescript X:** Sandbox/test numbers may work without it; production traffic will not.
+
+## Further reading
+
+- [SMS Alert API Alternatives Explained — OTP Abuse Controls for Education](docs/sms-alert-api-alternatives-explained-otp-abuse-co-snidzp.md)
